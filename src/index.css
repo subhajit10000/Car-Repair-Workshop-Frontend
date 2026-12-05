@@ -1,1 +1,82 @@
-@import "tailwindcss";.input-dark{width:100%;background:#09090b;border:1px solid #27272a;border-radius:.75rem;padding:.75rem;color:white;outline:none}.input-dark:focus{border-color:#eab308;box-shadow:0 0 0 3px rgba(234,179,8,.12)}
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   Responsive / cross-device foundations
+   ------------------------------------------------------------------ */
+@layer base {
+  html {
+    /* Stop iOS Safari / Android Chrome from inflating text after rotation */
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    /* Safety net: never allow sideways page scroll on phones */
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  img,
+  video,
+  svg,
+  canvas {
+    max-width: 100%;
+  }
+
+  /* A bare `grid` has an implicit auto column that grows to the min-content
+     of its children (inputs, long words) and forces horizontal overflow on
+     small screens. Make the default single column shrinkable. Any explicit
+     grid-cols-* / sm:grid-cols-* utility still wins (utilities layer). */
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Long emails, URLs, reg numbers etc. wrap instead of widening the page */
+  p, h1, h2, h3, h4, h5, h6, li, td, th, label, dd, dt, blockquote {
+    overflow-wrap: anywhere;
+  }
+
+  input,
+  select,
+  textarea {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  /* Honour the iPhone notch / home-indicator / Android gesture bar */
+  #root {
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+}
+
+/* iOS Safari zooms the page when a focused field has font-size < 16px.
+   Keep fields at 16px on touch-size screens only; desktop is untouched. */
+@media (max-width: 767.98px) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]),
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
+
+/* Respect users who ask for less motion (also helps low-end phones) */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.input-dark{width:100%;background:#09090b;border:1px solid #27272a;border-radius:.75rem;padding:.75rem;color:white;outline:none}.input-dark:focus{border-color:#eab308;box-shadow:0 0 0 3px rgba(234,179,8,.12)}

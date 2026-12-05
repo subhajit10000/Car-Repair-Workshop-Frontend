@@ -117,7 +117,7 @@ const Workshop = () => {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-zinc-900 flex items-center justify-center px-4">
+      <div className="min-h-dvh bg-zinc-900 flex items-center justify-center px-4">
         <div className="text-center">
           <div className="w-14 h-14 mx-auto rounded-full border-4 border-zinc-700 border-t-yellow-500 animate-spin" />
 
@@ -135,7 +135,7 @@ const Workshop = () => {
 
   if (error) {
     return (
-      <div className="min-h-screen bg-zinc-900 flex items-center justify-center px-4">
+      <div className="min-h-dvh bg-zinc-900 flex items-center justify-center px-4">
         <div className="w-full max-w-md bg-zinc-800/80 border border-zinc-700 rounded-3xl p-8 text-center shadow-2xl">
 
           <div className="w-16 h-16 mx-auto rounded-full bg-red-500/10 flex items-center justify-center">
@@ -167,7 +167,7 @@ const Workshop = () => {
 
   if (!workshops.length) {
     return (
-      <div className="min-h-screen bg-zinc-900 flex items-center justify-center px-4">
+      <div className="min-h-dvh bg-zinc-900 flex items-center justify-center px-4">
         <div className="text-center">
 
           <div className="w-16 h-16 mx-auto rounded-full bg-yellow-500/10 flex items-center justify-center">
@@ -192,7 +192,7 @@ const Workshop = () => {
   ====================================================== */
 
   return (
-    <div className="min-h-screen bg-zinc-900 text-white">
+    <div className="min-h-dvh bg-zinc-900 text-white">
 
       {/* =================================================
           HEADER

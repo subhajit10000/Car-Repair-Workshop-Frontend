@@ -261,7 +261,7 @@ const BookService = () => {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-zinc-900 flex items-center justify-center px-4">
+      <div className="min-h-dvh bg-zinc-900 flex items-center justify-center px-4">
         <div className="text-center">
           <div className="w-14 h-14 mx-auto rounded-full border-4 border-zinc-700 border-t-yellow-500 animate-spin" />
           <p className="mt-5 text-zinc-400">Loading booking details...</p>
@@ -276,7 +276,7 @@ const BookService = () => {
 
   if (loadError || !workshop) {
     return (
-      <div className="min-h-screen bg-zinc-900 flex items-center justify-center px-4">
+      <div className="min-h-dvh bg-zinc-900 flex items-center justify-center px-4">
         <div className="w-full max-w-md bg-zinc-800 border border-zinc-700 rounded-3xl p-8 text-center">
           <div className="w-16 h-16 mx-auto rounded-full bg-red-500/10 flex items-center justify-center">
             <AlertCircle className="w-8 h-8 text-red-500" />
@@ -306,7 +306,7 @@ const BookService = () => {
 
   if (booked) {
     return (
-      <div className="min-h-screen bg-zinc-900 flex items-center justify-center px-4 pt-20">
+      <div className="min-h-dvh bg-zinc-900 flex items-center justify-center px-4 pt-20">
         <div className="w-full max-w-lg bg-zinc-800 border border-zinc-700 rounded-3xl p-8 sm:p-10 text-center">
           <div className="w-16 h-16 mx-auto rounded-full bg-green-500/10 flex items-center justify-center">
             <CheckCircle2 className="w-9 h-9 text-green-500" />
@@ -374,7 +374,7 @@ const BookService = () => {
   ========================================================= */
 
   return (
-    <div className="min-h-screen bg-zinc-900 text-white">
+    <div className="min-h-dvh bg-zinc-900 text-white">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-16">
         <NavLink
           to={`/Workshop/${workshopId}`}

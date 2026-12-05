@@ -1,5 +1,5 @@
 {
-  "name": "car-detailing-frontend",
+  "name": "frontend",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -39,6 +39,6 @@
     "vite": "^8.2.2"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=20.19.0"
   }
 }

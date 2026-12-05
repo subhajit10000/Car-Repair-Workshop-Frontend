@@ -1,8 +1,9 @@
 import axios from "axios";
 import { getAccessToken } from "../utils/storage.js";
+import { API_URL } from "../config/env.js";
 
 // Matches backend/app.js: App.use("/api/v1/auth", authRouter)
-const BASE_URL = (import.meta.env.VITE_API_URL || "http://localhost:5000").replace(/\/+$/, "");
+const BASE_URL = API_URL;
 
 const axiosInstance = axios.create({
   baseURL: `${BASE_URL}/api/v1`,

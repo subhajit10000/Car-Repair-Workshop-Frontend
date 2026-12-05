@@ -83,7 +83,7 @@ const Service = () => {
   };
 
   return (
-    <div className="min-h-screen overflow-hidden bg-zinc-900 text-white">
+    <div className="min-h-dvh overflow-hidden bg-zinc-900 text-white">
 
       {/* =====================================================
           HERO

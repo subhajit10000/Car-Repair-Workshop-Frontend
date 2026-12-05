@@ -10,7 +10,6 @@ import {
   Users,
   ArrowRight,
 } from "lucide-react";
-import front from "../../assets/front.jpg";
 
 
 export default function Home() {
@@ -54,25 +53,25 @@ export default function Home() {
   return (
     <>
       <div className="ac-page bg-zinc-900 text-white">
-        <section className="relative h-168 w-full overflow-hidden">
+        <section className="relative min-h-168 w-full overflow-hidden">
           <img
-            className="ac-hero-img h-full w-full object-cover opacity-100"
-            src={front}
+            className="ac-hero-img absolute inset-0 h-full w-full object-cover opacity-100"
+            src={`https://res.cloudinary.com/xyskzwa8/image/upload/v1796445336/front.jpg`}
             alt="A car undergoing service at an AutoCare workshop"
           />
 
           <div className="absolute inset-0 bg-linear-to-r from-[#161515] to-[#111316]/20" />
 
-          <div className="absolute inset-0 flex items-center">
-            <div className="mx-auto w-full max-w-6xl px-6">
+          <div className="relative flex min-h-168 items-center py-28 sm:py-24">
+            <div className="mx-auto w-full max-w-6xl px-5 sm:px-6">
               <div className="max-w-xl">
                 {heroReady && (
                   <>
-                    <h1 className="ac-display ac-reveal ac-reveal-1 text-5xl font-semibold leading-[1.05] text-[#F5F3EE] sm:text-6xl">
+                    <h1 className="ac-display ac-reveal ac-reveal-1 text-4xl font-semibold leading-[1.08] text-[#F5F3EE] min-[400px]:text-5xl sm:text-6xl">
                       Precision care for every mile you drive
                     </h1>
 
-                    <p className="ac-reveal ac-reveal-2 mt-6 max-w-md text-lg leading-relaxed text-[#C7CDD6]">
+                    <p className="ac-reveal ac-reveal-2 mt-5 max-w-md text-base leading-relaxed sm:mt-6 sm:text-lg text-[#C7CDD6]">
                       Book certified diagnostics, maintenance, and repair —
                       then watch your vehicle's status update in real time,
                       from drop-off to drive-away.

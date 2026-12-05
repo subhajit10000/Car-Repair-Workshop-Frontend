@@ -122,7 +122,7 @@ const WorkshopDetails = () => {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-zinc-900 flex items-center justify-center px-4">
+      <div className="min-h-dvh bg-zinc-900 flex items-center justify-center px-4">
         <div className="text-center">
           <div className="w-14 h-14 mx-auto rounded-full border-4 border-zinc-700 border-t-yellow-500 animate-spin" />
 
@@ -140,7 +140,7 @@ const WorkshopDetails = () => {
 
   if (error || !workshop) {
     return (
-      <div className="min-h-screen bg-zinc-900 flex items-center justify-center px-4">
+      <div className="min-h-dvh bg-zinc-900 flex items-center justify-center px-4">
         <div className="w-full max-w-md bg-zinc-800 border border-zinc-700 rounded-3xl p-8 text-center">
           <div className="w-16 h-16 mx-auto rounded-full bg-red-500/10 flex items-center justify-center">
             <AlertCircle className="w-8 h-8 text-red-500" />
@@ -210,7 +210,7 @@ const WorkshopDetails = () => {
   ========================================================= */
 
   return (
-    <div className="min-h-screen bg-zinc-900 text-white">
+    <div className="min-h-dvh bg-zinc-900 text-white">
 
       {/* =====================================================
           BACK BUTTON

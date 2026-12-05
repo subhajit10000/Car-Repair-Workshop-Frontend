@@ -30,7 +30,7 @@ const CustomerDashboard = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-zinc-900 text-white">
+    <div className="min-h-dvh bg-zinc-900 text-white">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-16">
         <h1 className="text-2xl sm:text-3xl font-black">
           Welcome back{user?.firstName ? `, ${user.firstName}` : ""}

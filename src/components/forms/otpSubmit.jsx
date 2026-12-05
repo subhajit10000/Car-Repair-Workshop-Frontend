@@ -6,8 +6,8 @@ import {
   ArrowLeft,
   CheckCircle2,
 } from "lucide-react";
+import { API_URL } from "../../config/env.js";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 const OTP_LENGTH = 6;
 const RESEND_COOLDOWN_SECONDS = 60;
 

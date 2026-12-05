@@ -261,7 +261,7 @@ const MyVehicles = () => {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-zinc-900 flex items-center justify-center px-4">
+      <div className="min-h-dvh bg-zinc-900 flex items-center justify-center px-4">
         <div className="text-center">
           <div className="w-14 h-14 mx-auto rounded-full border-4 border-zinc-700 border-t-yellow-500 animate-spin" />
           <p className="mt-5 text-zinc-400">Loading your vehicles...</p>
@@ -271,7 +271,7 @@ const MyVehicles = () => {
   }
 
   return (
-    <div className="min-h-screen bg-zinc-900 text-white">
+    <div className="min-h-dvh bg-zinc-900 text-white">
       <input
         ref={fileInputRef}
         type="file"

@@ -685,7 +685,7 @@ const WorkshopDashboard = () => {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-zinc-900 flex items-center justify-center px-4">
+      <div className="min-h-dvh bg-zinc-900 flex items-center justify-center px-4">
         <div className="text-center">
           <div className="w-14 h-14 mx-auto rounded-full border-4 border-zinc-700 border-t-yellow-500 animate-spin" />
           <p className="mt-5 text-zinc-400">Loading your workshop...</p>
@@ -696,7 +696,7 @@ const WorkshopDashboard = () => {
 
   if (!workshopId) {
     return (
-      <div className="min-h-screen bg-zinc-900 flex items-center justify-center px-4">
+      <div className="min-h-dvh bg-zinc-900 flex items-center justify-center px-4">
         <div className="w-full max-w-md bg-zinc-800 border border-zinc-700 rounded-3xl p-8 text-center">
           <AlertCircle className="mx-auto text-yellow-500" size={36} />
           <h2 className="text-xl font-bold text-white mt-4">No Workshop Assigned</h2>
@@ -709,7 +709,7 @@ const WorkshopDashboard = () => {
   }
 
   return (
-    <div className="min-h-screen bg-zinc-900 text-white">
+    <div className="min-h-dvh bg-zinc-900 text-white">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-16">
         <div className="flex items-center gap-4">
           <div className="w-14 h-14 rounded-2xl bg-yellow-500 flex items-center justify-center shadow-lg shadow-yellow-500/20 shrink-0">

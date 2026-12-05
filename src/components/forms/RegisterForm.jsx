@@ -4,8 +4,8 @@ import { Link, useNavigate } from "react-router-dom";
 import { CarFront, ShieldCheck, CheckCircle2 } from "lucide-react";
 import OtpStep from "./otpSubmit.jsx";
 import { clearAuth, setAuthSession } from "../../utils/storage.js";
+import { API_URL } from "../../config/env.js";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 
 const Register = () => {
     const navigate = useNavigate();
@@ -163,7 +163,7 @@ const Register = () => {
     };
 
     return (
-        <div className="min-h-screen bg-zinc-900 text-white flex items-center justify-center px-4 py-24 sm:py-28">
+        <div className="min-h-dvh bg-zinc-900 text-white flex items-center justify-center px-4 py-24 sm:py-28">
 
             {/* Background Glow */}
             <div className="fixed top-20 left-1/2 -translate-x-1/2 w-96 h-96 bg-yellow-500/5 blur-3xl rounded-full pointer-events-none" />

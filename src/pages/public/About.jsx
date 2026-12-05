@@ -1,6 +1,4 @@
 
-import about from "../../assets/about.jpg";
-import workshop2 from "../../assets/workshop2.png";
 
 import {
   FaBullseye,
@@ -17,7 +15,7 @@ import { NavLink } from "react-router-dom";
 
 const About = () => {
   return (
-    <div className="min-h-screen w-full overflow-hidden bg-zinc-900 text-white">
+    <div className="min-h-dvh w-full overflow-hidden bg-zinc-900 text-white">
 
    
 {/* =====================================================
@@ -27,7 +25,7 @@ const About = () => {
 
   {/* Banner Image */}
   <img
-    src={about}
+    src={`https://res.cloudinary.com/xyskzwa8/image/upload/v1796445548/about.jpg`}
     alt="Car Repair Workshop"
     className="absolute inset-0 h-full w-full object-cover object-center"
   />
@@ -113,7 +111,7 @@ const About = () => {
             <div className="relative overflow-hidden rounded-3xl border border-zinc-800 bg-zinc-800 shadow-2xl">
 
               <img
-                src={workshop2}
+                src={`https://res.cloudinary.com/xyskzwa8/image/upload/v1796445546/workshop2.jpg`}
                 alt="Our Car Workshop"
                 className="h-100 w-full object-cover transition duration-700 group-hover:scale-105 sm:h-125 lg:h-140"
               />

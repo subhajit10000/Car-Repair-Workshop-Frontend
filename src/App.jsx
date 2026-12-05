@@ -1,35 +1,36 @@
 
+import { lazy, Suspense } from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
 
 import Navbar from "./components/common/Navbar.jsx";
 import Footer from "./components/common/Footer.jsx";
 
-import Home from "./pages/public/Home.jsx";
-import About from "./pages/public/About.jsx";
-import Workshop from "./pages/public/Workshop.jsx";
-import Login from "./components/forms/LoginForm.jsx";
-import Register from "./components/forms/RegisterForm.jsx";
-import ServicesPage from "./pages/public/Services.jsx";
-import CustomerDashboard from "./pages/customer/CustomerDashboard.jsx";
-import MyBookings from "./pages/customer/MyBookings.jsx";
-import MyVehicles from "./pages/customer/MyVehicles.jsx";
-import Profile from "./pages/customer/Profile.jsx";
-import BookService from "./pages/customer/BookService.jsx";
-import AdminDashboard from "./pages/admin/AdminDashboard.jsx";
-import ManageBookings from "./pages/admin/ManageBookings.jsx";
-import ManageWorkshops from "./pages/admin/ManageWorkshops.jsx";
-import NotFound from "./pages/public/NotFound.jsx";
-import WorkshopDetails from "./pages/workshop/WorkshopDetails.jsx";
-import WorkshopDashboard from "./pages/workshop/WorkshopDashboard.jsx";
+const Home = lazy(() => import("./pages/public/Home.jsx"));
+const About = lazy(() => import("./pages/public/About.jsx"));
+const Workshop = lazy(() => import("./pages/public/Workshop.jsx"));
+const Login = lazy(() => import("./components/forms/LoginForm.jsx"));
+const Register = lazy(() => import("./components/forms/RegisterForm.jsx"));
+const ServicesPage = lazy(() => import("./pages/public/Services.jsx"));
+const CustomerDashboard = lazy(() => import("./pages/customer/CustomerDashboard.jsx"));
+const MyBookings = lazy(() => import("./pages/customer/MyBookings.jsx"));
+const MyVehicles = lazy(() => import("./pages/customer/MyVehicles.jsx"));
+const Profile = lazy(() => import("./pages/customer/Profile.jsx"));
+const BookService = lazy(() => import("./pages/customer/BookService.jsx"));
+const AdminDashboard = lazy(() => import("./pages/admin/AdminDashboard.jsx"));
+const ManageBookings = lazy(() => import("./pages/admin/ManageBookings.jsx"));
+const ManageWorkshops = lazy(() => import("./pages/admin/ManageWorkshops.jsx"));
+const NotFound = lazy(() => import("./pages/public/NotFound.jsx"));
+const WorkshopDetails = lazy(() => import("./pages/workshop/WorkshopDetails.jsx"));
+const WorkshopDashboard = lazy(() => import("./pages/workshop/WorkshopDashboard.jsx"));
 import ProtectedRoute from "./routes/ProtectedRoute.jsx";
 import RoleRoute from "./routes/RoleRoute.jsx";
 import DashboardLayout from "./components/layout/DashboardLayout.jsx";
-import ManagerDashboard from "./pages/workshop/ManagerDashboard.jsx";
-import ServiceAdvisorDashboard from "./pages/workshop/ServiceAdvisorDashboard.jsx";
-import MechanicDashboard from "./pages/workshop/MechanicDashboard.jsx";
-import PaymentFeedback from "./pages/customer/PaymentFeedback.jsx";
-import Community from "./pages/customer/Community.jsx";
-import SalesAnalytics from "./pages/analytics/SalesAnalytics.jsx";
+const ManagerDashboard = lazy(() => import("./pages/workshop/ManagerDashboard.jsx"));
+const ServiceAdvisorDashboard = lazy(() => import("./pages/workshop/ServiceAdvisorDashboard.jsx"));
+const MechanicDashboard = lazy(() => import("./pages/workshop/MechanicDashboard.jsx"));
+const PaymentFeedback = lazy(() => import("./pages/customer/PaymentFeedback.jsx"));
+const Community = lazy(() => import("./pages/customer/Community.jsx"));
+const SalesAnalytics = lazy(() => import("./pages/analytics/SalesAnalytics.jsx"));
 
 const App = () => {
   const location = useLocation();
@@ -47,11 +48,12 @@ const App = () => {
   const hideNavbar = hideFooter;
 
   return (
-    <div className="min-h-screen bg-slate-950 text-white flex flex-col">
+    <div className="min-h-dvh bg-slate-950 text-white flex flex-col">
 
       {!hideNavbar && <Navbar />}
 
-      <main className="flex-1">
+      <main className="flex-1 min-w-0">
+        <Suspense fallback={<div className="grid min-h-[60dvh] place-items-center"><div className="h-10 w-10 animate-spin rounded-full border-2 border-zinc-700 border-t-yellow-500" role="status" aria-label="Loading" /></div>}>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
@@ -126,6 +128,7 @@ const App = () => {
           <Route path="/Workshop/:id" element={<WorkshopDetails />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
+        </Suspense>
       </main>
 
       {!hideFooter && <Footer />}

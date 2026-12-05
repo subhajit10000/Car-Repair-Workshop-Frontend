@@ -15,8 +15,8 @@ import {
 } from "lucide-react";
 import Button from "../ui/Button.jsx";
 import { setAuthSession } from "../../utils/storage.js";
+import { API_URL } from "../../config/env.js";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 
 const Login = () => {
   const navigate = useNavigate();
@@ -134,7 +134,7 @@ const Login = () => {
   };
 
   return (
-    <div className="min-h-screen bg-zinc-900 text-white flex items-center justify-center px-4 py-10 pt-24 relative overflow-hidden">
+    <div className="min-h-dvh bg-zinc-900 text-white flex items-center justify-center px-4 py-10 pt-24 relative overflow-hidden">
 
       {/* Background Effects */}
       <div className="absolute -top-40 -left-40 w-96 h-96 bg-yellow-500/10 rounded-full blur-3xl" />

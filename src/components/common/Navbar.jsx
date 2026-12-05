@@ -531,7 +531,7 @@ const Navbar = () => {
                 backdrop-blur-xl
                 shadow-2xl
                 shadow-black/30
-                max-h-[calc(100vh-90px)]
+                max-h-[calc(100dvh-90px)]
                 overflow-y-auto
               "
             >

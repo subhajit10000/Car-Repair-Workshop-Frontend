@@ -10,7 +10,7 @@ import {
 
 const NotFound = () => {
     return (
-        <div className="min-h-screen bg-zinc-950 text-white flex items-center justify-center px-4 py-10 relative overflow-hidden">
+        <div className="min-h-dvh bg-zinc-950 text-white flex items-center justify-center px-4 py-10 relative overflow-hidden">
 
         
      
