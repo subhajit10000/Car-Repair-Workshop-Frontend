@@ -26,12 +26,10 @@ const links = {
     ["Sales Analytics", "/analytics/sales", TrendingUp],
   ],
   SERVICE_ADVISOR: [
-    ["Dashboard", "/service-advisor-dashboard", LayoutDashboard],
     ["Customer Chat", "/service-advisor-dashboard", MessageCircle],
   ],
   MECHANIC: [
-    ["Dashboard", "/mechanic-dashboard", LayoutDashboard],
-    ["Customer Chat", "/mechanic-dashboard", MessageCircle],
+    ["My Repairs", "/mechanic-dashboard", Wrench],
   ],
 };
 

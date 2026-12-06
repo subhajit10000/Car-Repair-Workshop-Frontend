@@ -97,7 +97,7 @@ const Login = () => {
        * }
        */
 
-      const { accessToken, user } = data?.data || {};
+      const { accessToken, refreshToken, user } = data?.data || {};
 
       if (!user) {
         throw new Error("User information was not returned by the server.");
@@ -110,7 +110,7 @@ const Login = () => {
       // Store login information. Always clears out any stale token from a
       // previous session first (see utils/storage.js) so an old, no-longer-
       // valid account can't linger and break later requests.
-      setAuthSession(accessToken, user, remember);
+      setAuthSession(accessToken, user, remember, refreshToken);
 
       /*
        * ROLE-BASED NAVIGATION

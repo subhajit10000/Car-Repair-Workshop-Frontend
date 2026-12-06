@@ -6,7 +6,6 @@ const formatTime = (d) =>
 
 const ROLE_LABEL = {
   SERVICE_ADVISOR: "Service Advisor",
-  MECHANIC: "Mechanic",
   WORKSHOP_MANAGER: "Manager",
   ADMIN: "Admin",
 };
